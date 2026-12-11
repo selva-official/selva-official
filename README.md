@@ -1,4 +1,4 @@
-<!-- Profile README for github.com/Selvajilo. Custom artwork lives in ./assets -->
+<!-- Profile README for github.com/selva-official. Custom artwork lives in ./assets -->
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://selva2807.netlify.app"><img src="https://img.shields.io/badge/Portfolio-selva2807.netlify.app-22d3ee?style=for-the-badge&logo=netlify&logoColor=22d3ee&labelColor=0a1128" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/selva-n"><img src="https://img.shields.io/badge/LinkedIn-selva--n-3b82f6?style=for-the-badge&logo=linkedin&logoColor=3b82f6&labelColor=0a1128" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/Selvajilo?tab=followers"><img src="https://img.shields.io/github/followers/Selvajilo?label=Followers&style=for-the-badge&logo=github&logoColor=e2e8f0&labelColor=0a1128&color=3b82f6" alt="GitHub followers" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=Selvajilo&label=Profile%20views&color=22d3ee&style=for-the-badge&labelColor=0a1128" alt="Profile views" />
+<a href="https://selva2807.netlify.app"><img src="https://img.shields.io/badge/Portfolio-selva2807.netlify.app-22d3ee?style=for-the-badge&logo=netlify&logoColor=22d3ee&labelColor=0a1128" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/selva-n"><img src="https://img.shields.io/badge/LinkedIn-selva--n-3b82f6?style=for-the-badge&logo=linkedin&logoColor=3b82f6&labelColor=0a1128" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/selva-official?tab=followers"><img src="https://img.shields.io/github/followers/selva-official?label=Followers&style=for-the-badge&logo=github&logoColor=e2e8f0&labelColor=0a1128&color=3b82f6" alt="GitHub followers" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=selva-official&label=Profile%20views&color=22d3ee&style=for-the-badge&labelColor=0a1128" alt="Profile views" />
 
 </div>
 
@@ -99,7 +99,7 @@ My work is mainly about automation: report generation, invoice workflows, API in
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Selvajilo/Portfolio"><img src="./assets/card-portfolio.svg" width="100%" alt="Developer Portfolio project card" /></a>
+      <a href="https://github.com/selva-official/Portfolio"><img src="./assets/card-portfolio.svg" width="100%" alt="Developer Portfolio project card" /></a>
       <br /><br />
       <a href="https://selva2807.netlify.app"><img src="./assets/portfolio-preview.jpg" width="100%" alt="Screenshot of the live portfolio website" /></a>
       <br />
@@ -110,12 +110,12 @@ My work is mainly about automation: report generation, invoice workflows, API in
         <li>Plain HTML, CSS and JavaScript with no framework</li>
       </ul>
       <p>
-        <a href="https://github.com/Selvajilo/Portfolio"><b>Repository</b></a> ·
+        <a href="https://github.com/selva-official/Portfolio"><b>Repository</b></a> ·
         <a href="https://selva2807.netlify.app"><b>Live site</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Selvajilo/Attendance-ms"><img src="./assets/card-attendance.svg" width="100%" alt="Attendance Management System project card" /></a>
+      <a href="https://github.com/selva-official/Attendance-ms"><img src="./assets/card-attendance.svg" width="100%" alt="Attendance Management System project card" /></a>
       <br />
       <ul>
         <li>Separate login and dashboards for admin, staff and student roles</li>
@@ -129,7 +129,7 @@ My work is mainly about automation: report generation, invoice workflows, API in
         <b>Stack:</b> Laravel 10 · PHP · MySQL · Bootstrap 5 · jQuery · Chart.js
       </p>
       <p>
-        <a href="https://github.com/Selvajilo/Attendance-ms"><b>Repository</b></a>
+        <a href="https://github.com/selva-official/Attendance-ms"><b>Repository</b></a>
       </p>
     </td>
   </tr>
@@ -141,19 +141,19 @@ My work is mainly about automation: report generation, invoice workflows, API in
 
 <div align="center">
 
-<a href="https://github.com/Selvajilo"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Selvajilo&theme=tokyonight" width="100%" alt="GitHub profile details and contribution activity for Selvajilo" /></a>
+<a href="https://github.com/selva-official"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=selva-official&theme=tokyonight" width="100%" alt="GitHub profile details and contribution activity for selva-official" /></a>
 
-<a href="https://github.com/Selvajilo?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Selvajilo&theme=tokyonight" height="170" alt="Repositories per language" /></a>
+<a href="https://github.com/selva-official?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=selva-official&theme=tokyonight" height="170" alt="Repositories per language" /></a>
 
-<a href="https://github.com/Selvajilo"><img src="https://streak-stats.demolab.com?user=Selvajilo&background=0a1128&border=1e40af&stroke=1e3a5f&ring=22d3ee&fire=22d3ee&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=e2e8f0&dates=94a3b8" width="100%" alt="GitHub contribution streak for Selvajilo" /></a>
+<a href="https://github.com/selva-official"><img src="https://streak-stats.demolab.com?user=selva-official&background=0a1128&border=1e40af&stroke=1e3a5f&ring=22d3ee&fire=22d3ee&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=22d3ee&sideLabels=e2e8f0&dates=94a3b8" width="100%" alt="GitHub contribution streak for selva-official" /></a>
 
 <details>
   <summary><b>Contribution calendar</b></summary>
   <br />
-  <img src="https://ghchart.rshah.org/22d3ee/Selvajilo" width="100%" alt="GitHub contribution calendar for Selvajilo" />
+  <img src="https://ghchart.rshah.org/22d3ee/selva-official" width="100%" alt="GitHub contribution calendar for selva-official" />
 </details>
 
-<sub>Stats are generated live from public GitHub data. If a card fails to load, the full history is on the <a href="https://github.com/Selvajilo">profile page</a>.</sub>
+<sub>Stats are generated live from public GitHub data. If a card fails to load, the full history is on the <a href="https://github.com/selva-official">profile page</a>.</sub>
 
 </div>
 
@@ -180,7 +180,7 @@ My work is mainly about automation: report generation, invoice workflows, API in
 
 <div align="center">
 
-<a href="https://selva2807.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0a1128?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/selva-n"><img src="https://img.shields.io/badge/LinkedIn-0a1128?style=for-the-badge&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/Selvajilo"><img src="https://img.shields.io/badge/GitHub-0a1128?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" /></a>&nbsp;<a href="mailto:selvaebi143@gmail.com"><img src="https://img.shields.io/badge/Email-0a1128?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
+<a href="https://selva2807.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0a1128?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/selva-n"><img src="https://img.shields.io/badge/LinkedIn-0a1128?style=for-the-badge&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/selva-official"><img src="https://img.shields.io/badge/GitHub-0a1128?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" /></a>&nbsp;<a href="mailto:selvaebi143@gmail.com"><img src="https://img.shields.io/badge/Email-0a1128?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
 
 <br /><br />
 
