@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t">
+  <title id="t">Thanks for visiting — Selva N</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030712"/>
+      <stop offset="0.55" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#061a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="170" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'SFMono-Regular',Menlo,monospace}
+    .blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="170" fill="url(#bg)"/>
+    <rect width="1200" height="170" fill="url(#grid)"/>
+    <path fill="#3b82f6" fill-opacity="0.14">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 120 C200 90 400 150 600 120 C800 90 1000 150 1200 120 V170 H0Z;
+                M0 125 C200 150 400 95 600 125 C800 150 1000 95 1200 125 V170 H0Z;
+                M0 120 C200 90 400 150 600 120 C800 90 1000 150 1200 120 V170 H0Z"/>
+    </path>
+    <path fill="#22d3ee" fill-opacity="0.12">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0 140 C250 160 450 120 650 140 C850 160 1050 120 1200 140 V170 H0Z;
+                M0 135 C250 115 450 160 650 135 C850 115 1050 160 1200 135 V170 H0Z;
+                M0 140 C250 160 450 120 650 140 C850 160 1050 120 1200 140 V170 H0Z"/>
+    </path>
+    <text class="sans" x="600" y="70" text-anchor="middle" font-size="28" font-weight="700" fill="#e2e8f0">Thanks for stopping by<tspan fill="#22d3ee">.</tspan></text>
+    <text class="mono" x="600" y="102" text-anchor="middle" font-size="15" fill="#94a3b8">$ git commit -m "let's build something useful together"<tspan class="blink" fill="#22d3ee"> _</tspan></text>
+    <rect x="0.5" y="0.5" width="1199" height="169" rx="18" fill="none" stroke="url(#accent)" stroke-opacity="0.5"/>
+  </g>
+</svg>
